@@ -1,16 +1,13 @@
-## Hi there 👋
+![Joyce Chung: Law, AI tooling, creative tech](banner.png)
 
-<!--
-**joycec1/joycec1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I studied law, worked in aviation finance, and then got hooked on building things.
 
-Here are some ideas to get you started:
+These days I build internal AI tools in ad tech: LLM-powered triage that
+sorts support cases and escalations so people can stop doing it by hand.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently learning:** data structures and algorithms
+
+**Off-screen:** painting, board games, coffee shops, and scuba diving
+(PADI-certified, but out of practice!)
+
+📫 [LinkedIn](https://www.linkedin.com/in/joycechungyt/)
