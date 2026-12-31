@@ -11,3 +11,5 @@ sorts support cases and escalations so people can stop doing it by hand.
 (PADI-certified, but out of practice!)
 
 📫 [LinkedIn](https://www.linkedin.com/in/joycechungyt/)
+
+<sub>Older projects moved here from my previous account, @joycechungyt.</sub>
